@@ -21,10 +21,6 @@ I build production-oriented LLM/MCP agent systems, Myanmar NLP & machine learnin
 | [burmese-discord-music-bot](https://github.com/Phyo-Myat-Oo/burmese-discord-music-bot) | Backend / Catalog | JavaScript, Node.js, SQLite | Discord bot with indexed Burmese SQLite music catalog, pCloud/YouTube playback, interactive queues, and persistent playlists |
 | [face-recognition-siamese](https://github.com/Phyo-Myat-Oo/face-recognition-siamese) | Computer Vision | Python, Deep Learning, Siamese Networks | Face extraction, augmentation, and Siamese Network recognition pipeline |
 
-## Selected Private Architecture
-
-- **Burmese Podcast Mentor** *(Walkthrough available in interviews)* — Automated YouTube ingestion → GitHub Actions → Kaggle GPU transcription → schema-validated LLM learning packs → Discord delivery (`Python`, `pytest`, CI).
-
 ## Open Source & Community
 
 - Contributor to **Myanmar Data Tech (MMDT)** — [`Myanmar-Data-Tech/mmdt-member-bot`](https://github.com/Myanmar-Data-Tech/mmdt-member-bot) (Starlette / Cloud Run Telegram webhook bot with read-only Google Sheets API integration).
