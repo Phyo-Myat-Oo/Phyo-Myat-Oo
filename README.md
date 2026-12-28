@@ -21,7 +21,7 @@ I build machine learning and deep learning models, Myanmar NLP and LLM workflows
 | Project | Focus | Stack | Highlights |
 | --- | --- | --- | --- |
 | [Burmese_Poem](https://github.com/Phyo-Myat-Oo/Burmese_Poem) | Data Science / Myanmar NLP | Python, TensorFlow, OCR, Gemini | End-to-end Myanmar poetry pipeline on 1,148 poems (OCR → Gemini JSON → DL); syllable tokenization boosted Transformer accuracy by +7.82 pp (74.35% → 82.17%) |
-| [arrakis-life-os](https://github.com/Phyo-Myat-Oo/arrakis-life-os) | AI Engineering / Systems | Python, FastAPI, SQLite, React, TypeScript, MCP | Offline-first Life OS with 116-tool MCP AI agent integration, conflict-safe sync, and CI (`pytest`, `ruff`, `vitest`) |
+| [arrakis-life-os](https://github.com/Phyo-Myat-Oo/arrakis-life-os) ([Live](https://arrakis-os.site/)) | AI Engineering / Systems | Python, FastAPI, SQLite, React, TypeScript, MCP | Offline-first Life OS with 116-tool MCP AI agent integration, conflict-safe sync, and CI (`pytest`, `ruff`, `vitest`) |
 | [healthyLife](https://github.com/Phyo-Myat-Oo/healthyLife) | AI Agents / LLMs | Python, Flask, Gemini API, Docker | 5-step sequential Gemini multi-agent wellness planner with Google Places API integration and structured JSON output |
 | [face-recognition-siamese](https://github.com/Phyo-Myat-Oo/face-recognition-siamese) | Computer Vision / DL | Python, PyTorch, MTCNN, Hugging Face | Siamese Network (`InceptionResnetV1`) + MTCNN face & emotion recognition pipeline (88.33% across 15 identities) |
 | [ko-kyaw-gyi](https://github.com/Phyo-Myat-Oo/ko-kyaw-gyi) | SQL / Full-Stack | PostgreSQL (Supabase RLS), Next.js, TypeScript, Playwright | Bilingual EN/MY futsal matchmaking platform with 20+ hardened PostgreSQL migrations and automated Playwright CI |
@@ -34,5 +34,6 @@ I build machine learning and deep learning models, Myanmar NLP and LLM workflows
 
 ## Contact
 
+- **Portfolio:** [phyo-myat-oo.github.io](https://phyo-myat-oo.github.io/)
 - **LinkedIn:** [linkedin.com/in/phyo-myat-oo](https://www.linkedin.com/in/phyo-myat-oo/)
 - **Email:** phyomyatoo.work.1999@gmail.com
