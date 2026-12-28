@@ -2,24 +2,30 @@
 
 **AI Engineer · Data Scientist · Data Engineer** — Yangon, Myanmar
 
-I build production-oriented LLM/MCP agent systems, Myanmar NLP & machine learning pipelines, and reliable backend/data infrastructure with automated testing and CI.
+I build machine learning and deep learning models, Myanmar NLP and LLM workflows, and reliable Python/SQL data and backend systems backed by automated testing and CI.
 
 ## Focus & Core Stack
 
-- **AI Engineering:** LLM orchestration, MCP tool servers, structured extraction (Gemini / OpenAI), multi-agent workflows, schema validation
-- **Data Science & ML:** Deep learning, Myanmar NLP, computer vision (Siamese networks), Python, PyTorch, scikit-learn, Jupyter
-- **Data & Backend Engineering:** Python, FastAPI, Django REST, SQL (PostgreSQL / Supabase RLS, SQLite WAL), Docker, GitHub Actions CI, automated data pipelines
+- **AI Engineering:** Large Language Models (LLMs), Generative AI, Prompt Engineering, Multi-Agent Workflows, Gemini API, Hugging Face, MCP Integration
+- **Data Science & Machine Learning:** Deep Learning (DNNs, CNNs, RNNs, Transformers), Natural Language Processing (Myanmar NLP), Computer Vision (Siamese Networks, MTCNN), Statistical Data Analysis — `Python`, `TensorFlow`, `PyTorch`, `Scikit-Learn`, `Pandas`
+- **Data & Software Engineering:** Relational Databases & Modeling (`SQL`, `PostgreSQL`, `SQLite`), Data Pipelines & Automation, Python Engineering (OOP, `pytest`, optimization), `FastAPI`, `Docker`, `GitHub Actions CI`, `Bash`, `React / TypeScript`
+
+## Certifications
+
+- **Deep Learning & ML:** Deep Learning Specialization (*Coursera / DeepLearning.AI*), TensorFlow Developer (*Coursera*), Machine Learning Specialization (*Coursera / DeepLearning.AI*), Foundations of Deep Learning — Grade A+ (*Myanmar Data Tech*), Practical Machine Learning (*Women in AI APAC*)
+- **Data, SQL & NLP:** Data Analyst in Python, Associate Data Analyst in SQL (PostgreSQL), Natural Language Processing in Python, Python Developer (*DataCamp*)
+- **AI & Web:** Google AI Essentials (*Google*), Meta React (*Meta*)
 
 ## Featured Projects
 
-| Project | Domain | Stack | Highlights |
+| Project | Focus | Stack | Highlights |
 | --- | --- | --- | --- |
-| [arrakis-life-os](https://github.com/Phyo-Myat-Oo/arrakis-life-os) | AI / Systems | FastAPI, SQLite WAL, React, Electron, Android, MCP | Offline-first Life OS with 116-tool Hermes MCP agent integration, conflict-safe sync, and CI (`pytest`, `ruff`, `vitest`) |
-| [Burmese_Poem](https://github.com/Phyo-Myat-Oo/Burmese_Poem) | Data Science / NLP | Python, OCR, Gemini, Deep Learning | End-to-end Myanmar poetry pipeline: OCR → Gemini structured JSON extraction → custom annotation editor → DL classification |
-| [ko-kyaw-gyi](https://github.com/Phyo-Myat-Oo/ko-kyaw-gyi) | Full-Stack / Data | Next.js, TypeScript, Supabase PostgreSQL, Playwright | Bilingual EN/MY futsal matchmaking platform with RLS security migrations and automated WCAG/E2E release gates |
-| [healthyLife](https://github.com/Phyo-Myat-Oo/healthyLife) | AI Agents | Python, Flask, Docker, LLMs | Multi-agent wellness web application with orchestrated specialist agents |
-| [burmese-discord-music-bot](https://github.com/Phyo-Myat-Oo/burmese-discord-music-bot) | Backend / Catalog | JavaScript, Node.js, SQLite | Discord bot with indexed Burmese SQLite music catalog, pCloud/YouTube playback, interactive queues, and persistent playlists |
-| [face-recognition-siamese](https://github.com/Phyo-Myat-Oo/face-recognition-siamese) | Computer Vision | Python, Deep Learning, Siamese Networks | Face extraction, augmentation, and Siamese Network recognition pipeline |
+| [Burmese_Poem](https://github.com/Phyo-Myat-Oo/Burmese_Poem) | Data Science / Myanmar NLP | Python, TensorFlow, OCR, Gemini | End-to-end Myanmar poetry pipeline on 1,148 poems (OCR → Gemini JSON → DL); syllable tokenization boosted Transformer accuracy by +7.82 pp (74.35% → 82.17%) |
+| [arrakis-life-os](https://github.com/Phyo-Myat-Oo/arrakis-life-os) | AI Engineering / Systems | Python, FastAPI, SQLite, React, TypeScript, MCP | Offline-first Life OS with 116-tool MCP AI agent integration, conflict-safe sync, and CI (`pytest`, `ruff`, `vitest`) |
+| [healthyLife](https://github.com/Phyo-Myat-Oo/healthyLife) | AI Agents / LLMs | Python, Flask, Gemini API, Docker | 5-step sequential Gemini multi-agent wellness planner with Google Places API integration and structured JSON output |
+| [face-recognition-siamese](https://github.com/Phyo-Myat-Oo/face-recognition-siamese) | Computer Vision / DL | Python, PyTorch, MTCNN, Hugging Face | Siamese Network (`InceptionResnetV1`) + MTCNN face & emotion recognition pipeline (88.33% across 15 identities) |
+| [ko-kyaw-gyi](https://github.com/Phyo-Myat-Oo/ko-kyaw-gyi) | SQL / Full-Stack | PostgreSQL (Supabase RLS), Next.js, TypeScript, Playwright | Bilingual EN/MY futsal matchmaking platform with 20+ hardened PostgreSQL migrations and automated Playwright CI |
+| [burmese-discord-music-bot](https://github.com/Phyo-Myat-Oo/burmese-discord-music-bot) | Data Catalog / Backend | SQLite, JavaScript, Node.js | Discord bot powered by an indexed SQLite Burmese music catalog, fallback stream resolution, and persistent playlists |
 
 ## Open Source & Community
 
