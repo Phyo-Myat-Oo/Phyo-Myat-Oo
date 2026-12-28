@@ -28,5 +28,5 @@ I build production-oriented LLM/MCP agent systems, Myanmar NLP & machine learnin
 
 ## Contact
 
-- **LinkedIn:** [linkedin.com/in/phyo-myat-oo-8aa753317](https://www.linkedin.com/in/phyo-myat-oo-8aa753317/)
+- **LinkedIn:** [linkedin.com/in/phyo-myat-oo](https://www.linkedin.com/in/phyo-myat-oo/)
 - **Email:** phyomyatoo.work.1999@gmail.com
